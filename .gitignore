@@ -1,0 +1,9 @@
+node_modules/
+wa_auth/
+.env
+credentials.json
+token.json
+wa_store.json
+*.log
+dist/
+desktop-frontend/dist/
