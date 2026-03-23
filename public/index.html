@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Email Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div id="loader" class="loader-container">
+        <div class="blob"></div>
+        <h2>Analyzing your inbox...</h2>
+        <p>Gemini 2.5 is reading & categorizing your recent emails.</p>
+    </div>
+
+    <div id="main-content" class="hidden container">
+        <header>
+            <h1>Inbox <span>AI</span></h1>
+            <p>Your emails, intelligently summarized and prioritized.</p>
+        </header>
+
+        <div class="emails-section">
+            <div id="emails-container" class="email-list">
+                <!-- Cards will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
